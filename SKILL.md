@@ -1,9 +1,9 @@
 ---
-name: Reveal.js Slide Creator
+name: revealjs-slide-creator
 description: Creates beautiful HTML slides using Reveal.js via CDN. Outputs a single HTML file.
 ---
 
-# Reveal.js Slide Creator Skill
+# Reveal.js Slide Creator
 
 ## Objective
 Use this skill when the user asks you to create a presentation, slides, or a Reveal.js slidedeck. You will generate a self-contained HTML file using the Reveal.js CDN.
